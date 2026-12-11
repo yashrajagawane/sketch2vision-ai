@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <title>Sketch2Vision AI</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#studio" aria-label="Sketch2Vision home">
+        <span class="brand-mark">S<span>2</span>V</span>
+        <span class="brand-copy"><strong>Sketch2Vision</strong><small>AI portrait studio</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="studio"><span class="nav-icon">◫</span> Studio</button>
+        <button class="nav-item" data-view="history"><span class="nav-icon">◷</span> History</button>
+        <button class="nav-item" data-view="training"><span class="nav-icon">⌁</span> Training &amp; evaluation</button>
+        <button class="nav-item" data-view="architecture"><span class="nav-icon">⌘</span> Architecture</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="dataset-note"><span class="tiny-dot"></span><span>CUHK face sketch subset<br><b>188 paired samples available</b></span></div>
+        <div class="side-foot">B.Tech project · research prototype</div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="crumb"><span>Sketch2Vision</span><i>/</i><b id="crumb-current">Studio</b></div>
+        <div class="topbar-right"><span id="model-status" class="status-pill"><span></span> Checking model</span><button id="theme-toggle" class="icon-button" title="Toggle theme" aria-label="Toggle theme">◐</button></div>
+      </header>
+
+      <section id="view-studio" class="view active-view">
+        <div class="page-heading">
+          <div><div class="eyebrow">GENERATIVE PORTRAIT LAB</div><h1>From sketch to portrait.</h1><p>Translate a face drawing into a portrait with the trained CUHK Pix2Pix model.</p></div>
+          <div class="model-chip"><span class="chip-icon">✳</span><span><b>Pix2Pix U-Net</b><small>Conditional GAN · 128 × 160</small></span></div>
+        </div>
+
+        <div class="studio-layout">
+          <section class="panel input-panel">
+            <div class="panel-title"><div><span class="step-tag">01</span><h2>Your sketch</h2></div><span class="subtle">PNG, JPG, WEBP · max 10 MB</span></div>
+            <label class="dropzone" id="dropzone" for="image-input">
+              <input id="image-input" type="file" accept="image/png,image/jpeg,image/webp">
+              <span class="upload-icon">↑</span><b>Drop a sketch here</b><span>or <u>browse files</u></span>
+            </label>
+            <div class="sample-heading"><span>OR TRY A CUHK SAMPLE</span><i></i></div>
+            <div id="samples" class="sample-grid"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+            <div id="input-meta" class="input-meta">Choose an image or a sample to begin.</div>
+            <button id="generate-button" class="primary-button" disabled><span>Generate portrait</span><span>→</span></button>
+          </section>
+
+          <section class="panel result-panel">
+            <div class="panel-title"><div><span class="step-tag">02</span><h2>Portrait result</h2></div><span id="result-meta" class="subtle">Ready when you are</span></div>
+            <div class="compare-grid">
+              <div class="image-card"><div class="image-label"><span>INPUT SKETCH</span><span class="image-badge">SOURCE</span></div><div class="image-stage" id="input-stage"><div class="empty-state"><span class="empty-art">✳</span><b>Your sketch will appear here</b><small>Upload a face drawing or select a sample</small></div><img id="input-preview" alt="Input sketch preview" hidden></div></div>
+              <div class="image-card output-card"><div class="image-label"><span>GENERATED PORTRAIT</span><span class="image-badge accent-badge">AI OUTPUT</span></div><div class="image-stage" id="output-stage"><div class="empty-state"><span class="empty-art">◌</span><b>Your portrait will appear here</b><small>The trained generator creates a paired result</small></div><img id="output-preview" alt="Generated portrait" hidden><div id="loading-overlay" class="loading-overlay" hidden><div class="spinner"></div><b>Generating portrait</b><small>Running the trained model…</small></div></div></div>
+            </div>
+            <div id="result-message" class="result-message" role="status"></div>
+            <div class="result-actions"><span id="inference-time" class="subtle"></span><a id="download-button" class="secondary-button disabled" href="#" aria-disabled="true">↓ <span>Download portrait</span></a></div>
+          </section>
+        </div>
+        <div class="privacy-note"><span>ⓘ</span> Sketches are processed by this local application and saved in its generation history.</div>
+      </section>
+
+      <section id="view-history" class="view">
+        <div class="page-heading compact-heading"><div><div class="eyebrow">YOUR RECENT WORK</div><h1>Generation history</h1><p>Previous sketches and portraits created in this browser session and saved on this server.</p></div><button class="secondary-button" id="refresh-history">↻ <span>Refresh</span></button></div>
+        <div id="history-grid" class="history-grid"><div class="empty-panel">Loading saved generations…</div></div>
+      </section>
+
+      <section id="view-training" class="view">
+        <div class="page-heading compact-heading"><div><div class="eyebrow">MODEL TELEMETRY</div><h1>Training &amp; evaluation</h1><p>Only measured training and held-out test results are shown here.</p></div><span class="dataset-badge">OFFICIAL CUHK TEST · 100 PAIRS</span></div>
+        <div id="evaluation-kpis" class="kpi-grid"><div class="kpi-card"><small>PSNR</small><b>—</b><span>Awaiting evaluation</span></div><div class="kpi-card"><small>SSIM</small><b>—</b><span>Awaiting evaluation</span></div><div class="kpi-card"><small>MAE</small><b>—</b><span>Awaiting evaluation</span></div><div class="kpi-card"><small>INFERENCE</small><b>—</b><span>Awaiting evaluation</span></div></div>
+        <div class="telemetry-grid">
+          <div class="panel chart-panel"><div class="panel-title"><div><h2>Loss by epoch</h2><p>Generator and discriminator losses from the actual training run.</p></div><span class="chart-legend"><i class="legend-g"></i> Generator <i class="legend-d"></i> Discriminator</span></div><canvas id="loss-chart" height="230"></canvas><div id="training-empty" class="chart-empty">Training history will appear after the first completed epoch.</div></div>
+          <div class="panel run-panel"><div class="panel-title"><div><h2>Run details</h2><p>Configuration used by the current checkpoint.</p></div></div><div id="run-details" class="detail-list"><div><span>Framework</span><b>TensorFlow / Keras</b></div><div><span>Dataset</span><b>CUHK paired subset</b></div><div><span>Train / validation</span><b>62 / 13 identities</b></div><div><span>Checkpoint</span><b id="checkpoint-detail">Not available</b></div></div></div>
+        </div>
+        <div class="panel preview-panel"><div class="panel-title"><div><h2>Held-out examples</h2><p>Input sketch, ground-truth photograph, and model output from the official test split.</p></div></div><div id="evaluation-examples" class="eval-examples"><div class="empty-panel">Evaluation examples will appear after evaluation completes.</div></div></div>
+        <div class="panel training-previews-panel"><div class="panel-title"><div><h2>Training previews</h2><p>Validation triplets saved after each epoch.</p></div></div><div id="training-previews" class="training-previews"><div class="empty-panel">No epoch previews yet.</div></div></div>
+      </section>
+
+      <section id="view-architecture" class="view">
+        <div class="page-heading compact-heading"><div><div class="eyebrow">UNDER THE HOOD</div><h1>Model architecture</h1><p>A compact conditional GAN chosen for the available CUHK subset and CPU-only runtime.</p></div></div>
+        <div class="architecture-flow"><div class="flow-card"><span class="flow-num">01</span><div class="flow-icon sketch-icon">▧</div><h3>Sketch input</h3><p>RGB image, EXIF-corrected, white letterboxed to 128 × 160 and normalized to [−1, 1].</p></div><div class="flow-arrow">→</div><div class="flow-card featured-flow"><span class="flow-num">02</span><div class="flow-icon">⌘</div><h3>U-Net generator</h3><p>Five encoder levels, mirrored decoder, skip connections and a tanh RGB output.</p></div><div class="flow-arrow">→</div><div class="flow-card"><span class="flow-num">03</span><div class="flow-icon output-icon">▧</div><h3>Portrait output</h3><p>128 × 160 RGB prediction, converted to PNG for preview and download.</p></div></div>
+        <div class="architecture-details"><div class="panel"><div class="eyebrow">GENERATOR</div><h2>Paired U-Net</h2><p>The encoder reduces the sketch to compact facial features. Decoder stages upsample these features and concatenate encoder activations to retain face shape, eye placement, and contour information.</p><ul><li>5 downsampling stages</li><li>Skip-connected upsampling path</li><li>Batch normalization and ReLU blocks</li><li>RGB output with tanh activation</li></ul></div><div class="panel"><div class="eyebrow">DISCRIMINATOR</div><h2>70 × 70 PatchGAN</h2><p>A conditional discriminator receives the sketch and either the real or generated photo. Its local patch decisions encourage realistic face details while the sketch conditions the output.</p><ul><li>Conditioned on sketch/photo pairs</li><li>Patch-level binary logits</li><li>Adversarial binary cross-entropy</li><li>L1 reconstruction weight: 100</li></ul></div><div class="panel wide-panel"><div class="eyebrow">DATA &amp; TRAINING</div><h2>Small, identity-separated CUHK experiment</h2><p>The supplied archives contain 88 paired training identities and 100 disjoint official test identities from the CUHK portion of CUFS. The 88 training pairs are split into 62 train, 13 validation, and 13 internal held-out subjects. The other CUFS subsets are not included in the supplied files.</p><p>Paired images are resized with aspect ratio preserved to a 128 × 160 canvas. Training uses synchronized horizontal flips. Evaluation uses the aligned 200 × 250 official test pairs. Pixel metrics are useful for comparison, but this small dataset cannot support claims of broad photorealistic generalization.</p></div></div>
+      </section>
+
+      <footer class="app-footer"><span>Sketch2Vision AI</span><span>Built for research demonstration · Outputs may be low fidelity on this small training set</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
