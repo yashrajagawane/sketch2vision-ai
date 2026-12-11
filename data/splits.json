@@ -1,0 +1,1328 @@
+{
+  "seed": 42,
+  "source": "CUHK subset distributed in the supplied CUFS archives",
+  "training": [
+    {
+      "identity": "m-014",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-014-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-014-01.jpg",
+      "sketch_name": "m2-014-01-sz1.jpg",
+      "photo_name": "m-014-01.jpg"
+    },
+    {
+      "identity": "m-033",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-033-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-033-01.jpg",
+      "sketch_name": "m2-033-01-sz1.jpg",
+      "photo_name": "m-033-01.jpg"
+    },
+    {
+      "identity": "f-037",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-037-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-037-01.jpg",
+      "sketch_name": "f2-037-01-sz1.jpg",
+      "photo_name": "f-037-01.jpg"
+    },
+    {
+      "identity": "m-030",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-030-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-030-01.jpg",
+      "sketch_name": "m2-030-01-sz1.jpg",
+      "photo_name": "m-030-01.jpg"
+    },
+    {
+      "identity": "m-013",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-013-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-013-01.jpg",
+      "sketch_name": "m2-013-01-sz1.jpg",
+      "photo_name": "m-013-01.jpg"
+    },
+    {
+      "identity": "m-061",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-061-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-061-01.jpg",
+      "sketch_name": "m2-061-01-sz1.jpg",
+      "photo_name": "m-061-01.jpg"
+    },
+    {
+      "identity": "m-017",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-017-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-017-01.jpg",
+      "sketch_name": "m2-017-01-sz1.jpg",
+      "photo_name": "m-017-01.jpg"
+    },
+    {
+      "identity": "m-052",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-052-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-052-01.jpg",
+      "sketch_name": "m2-052-01-sz1.jpg",
+      "photo_name": "m-052-01.jpg"
+    },
+    {
+      "identity": "f-017",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-017-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-017-01.jpg",
+      "sketch_name": "f2-017-01-sz1.jpg",
+      "photo_name": "f-017-01.jpg"
+    },
+    {
+      "identity": "f-028",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-028-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-028-01.jpg",
+      "sketch_name": "f2-028-01-sz1.jpg",
+      "photo_name": "f-028-01.jpg"
+    },
+    {
+      "identity": "f-023",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-023-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-023-01.jpg",
+      "sketch_name": "f2-023-01-sz1.jpg",
+      "photo_name": "f-023-01.jpg"
+    },
+    {
+      "identity": "m-045",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-045-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-045-01.jpg",
+      "sketch_name": "m2-045-01-sz1.jpg",
+      "photo_name": "m-045-01.jpg"
+    },
+    {
+      "identity": "m-025",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-025-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-025-01.jpg",
+      "sketch_name": "m2-025-01-sz1.jpg",
+      "photo_name": "m-025-01.jpg"
+    },
+    {
+      "identity": "m-024",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-024-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-024-01.jpg",
+      "sketch_name": "m2-024-01-sz1.jpg",
+      "photo_name": "m-024-01.jpg"
+    },
+    {
+      "identity": "f-012",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-012-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-012-01.jpg",
+      "sketch_name": "f2-012-01-sz1.jpg",
+      "photo_name": "f-012-01.jpg"
+    },
+    {
+      "identity": "m-008",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-008-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-008-01.jpg",
+      "sketch_name": "m2-008-01-sz1.jpg",
+      "photo_name": "m-008-01.jpg"
+    },
+    {
+      "identity": "m-046",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-046-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-046-01.jpg",
+      "sketch_name": "m2-046-01-sz1.jpg",
+      "photo_name": "m-046-01.jpg"
+    },
+    {
+      "identity": "f-007",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-007-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-007-01.jpg",
+      "sketch_name": "f2-007-01-sz1.jpg",
+      "photo_name": "f-007-01.jpg"
+    },
+    {
+      "identity": "f-021",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-021-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-021-01.jpg",
+      "sketch_name": "f2-021-01-sz1.jpg",
+      "photo_name": "f-021-01.jpg"
+    },
+    {
+      "identity": "m-012",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-012-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-012-01.jpg",
+      "sketch_name": "m2-012-01-sz1.jpg",
+      "photo_name": "m-012-01.jpg"
+    },
+    {
+      "identity": "m-022",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-022-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-022-01.jpg",
+      "sketch_name": "m2-022-01-sz1.jpg",
+      "photo_name": "m-022-01.jpg"
+    },
+    {
+      "identity": "f-027",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-027-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-027-01.jpg",
+      "sketch_name": "f2-027-01-sz1.jpg",
+      "photo_name": "f-027-01.jpg"
+    },
+    {
+      "identity": "m-036",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-036-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-036-01.jpg",
+      "sketch_name": "m2-036-01-sz1.jpg",
+      "photo_name": "m-036-01.jpg"
+    },
+    {
+      "identity": "f-029",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-029-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-029-01.jpg",
+      "sketch_name": "f2-029-01-sz1.jpg",
+      "photo_name": "f-029-01.jpg"
+    },
+    {
+      "identity": "f-010",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-010-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-010-01.jpg",
+      "sketch_name": "f2-010-01-sz1.jpg",
+      "photo_name": "f-010-01.jpg"
+    },
+    {
+      "identity": "f-011",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-011-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-011-01.jpg",
+      "sketch_name": "f2-011-01-sz1.jpg",
+      "photo_name": "f-011-01.jpg"
+    },
+    {
+      "identity": "m-040",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-040-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-040-01.jpg",
+      "sketch_name": "m2-040-01-sz1.jpg",
+      "photo_name": "m-040-01.jpg"
+    },
+    {
+      "identity": "m-037",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-037-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-037-01.jpg",
+      "sketch_name": "m2-037-01-sz1.jpg",
+      "photo_name": "m-037-01.jpg"
+    },
+    {
+      "identity": "m-055",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-055-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-055-01.jpg",
+      "sketch_name": "m2-055-01-sz1.jpg",
+      "photo_name": "m-055-01.jpg"
+    },
+    {
+      "identity": "f-014",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-014-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-014-01.jpg",
+      "sketch_name": "f2-014-01-sz1.jpg",
+      "photo_name": "f-014-01.jpg"
+    },
+    {
+      "identity": "m-062",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-062-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-062-01.jpg",
+      "sketch_name": "m2-062-01-sz1.jpg",
+      "photo_name": "m-062-01.jpg"
+    },
+    {
+      "identity": "f-026",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-026-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-026-01.jpg",
+      "sketch_name": "f2-026-01-sz1.jpg",
+      "photo_name": "f-026-01.jpg"
+    },
+    {
+      "identity": "m-047",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-047-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-047-01.jpg",
+      "sketch_name": "m2-047-01-sz1.jpg",
+      "photo_name": "m-047-01.jpg"
+    },
+    {
+      "identity": "m-018",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-018-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-018-01.jpg",
+      "sketch_name": "m2-018-01-sz1.jpg",
+      "photo_name": "m-018-01.jpg"
+    },
+    {
+      "identity": "f-015",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-015-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-015-01.jpg",
+      "sketch_name": "f2-015-01-sz1.jpg",
+      "photo_name": "f-015-01.jpg"
+    },
+    {
+      "identity": "m-026",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-026-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-026-01.jpg",
+      "sketch_name": "m2-026-01-sz1.jpg",
+      "photo_name": "m-026-01.jpg"
+    },
+    {
+      "identity": "m-023",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-023-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-023-01.jpg",
+      "sketch_name": "m2-023-01-sz1.jpg",
+      "photo_name": "m-023-01.jpg"
+    },
+    {
+      "identity": "f-005",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-005-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-005-01.jpg",
+      "sketch_name": "f2-005-01-sz1.jpg",
+      "photo_name": "f-005-01.jpg"
+    },
+    {
+      "identity": "m-059",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-059-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-059-01.jpg",
+      "sketch_name": "m2-059-01-sz1.jpg",
+      "photo_name": "m-059-01.jpg"
+    },
+    {
+      "identity": "m-032",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-032-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-032-01.jpg",
+      "sketch_name": "m2-032-01-sz1.jpg",
+      "photo_name": "m-032-01.jpg"
+    },
+    {
+      "identity": "m-057",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-057-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-057-01.jpg",
+      "sketch_name": "m2-057-01-sz1.jpg",
+      "photo_name": "m-057-01.jpg"
+    },
+    {
+      "identity": "m-028",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-028-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-028-01.jpg",
+      "sketch_name": "m2-028-01-sz1.jpg",
+      "photo_name": "m-028-01.jpg"
+    },
+    {
+      "identity": "f-030",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-030-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-030-01.jpg",
+      "sketch_name": "f2-030-01-sz1.jpg",
+      "photo_name": "f-030-01.jpg"
+    },
+    {
+      "identity": "m-049",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-049-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-049-01.jpg",
+      "sketch_name": "m2-049-01-sz1.jpg",
+      "photo_name": "m-049-01.jpg"
+    },
+    {
+      "identity": "m-039",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-039-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-039-01.jpg",
+      "sketch_name": "m2-039-01-sz1.jpg",
+      "photo_name": "m-039-01.jpg"
+    },
+    {
+      "identity": "f-034",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-034-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-034-01.jpg",
+      "sketch_name": "f2-034-01-sz1.jpg",
+      "photo_name": "f-034-01.jpg"
+    },
+    {
+      "identity": "f-032",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-032-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-032-01.jpg",
+      "sketch_name": "f2-032-01-sz1.jpg",
+      "photo_name": "f-032-01.jpg"
+    },
+    {
+      "identity": "m-053",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-053-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-053-01.jpg",
+      "sketch_name": "m2-053-01-sz1.jpg",
+      "photo_name": "m-053-01.jpg"
+    },
+    {
+      "identity": "m-060",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-060-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-060-01.jpg",
+      "sketch_name": "m2-060-01-sz1.jpg",
+      "photo_name": "m-060-01.jpg"
+    },
+    {
+      "identity": "f-009",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-009-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-009-01.jpg",
+      "sketch_name": "f2-009-01-sz1.jpg",
+      "photo_name": "f-009-01.jpg"
+    },
+    {
+      "identity": "m-029",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-029-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-029-01.jpg",
+      "sketch_name": "m2-029-01-sz1.jpg",
+      "photo_name": "m-029-01.jpg"
+    },
+    {
+      "identity": "m-050",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-050-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-050-01.jpg",
+      "sketch_name": "m2-050-01-sz1.jpg",
+      "photo_name": "m-050-01.jpg"
+    },
+    {
+      "identity": "f-016",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-016-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-016-01.jpg",
+      "sketch_name": "f2-016-01-sz1.jpg",
+      "photo_name": "f-016-01.jpg"
+    },
+    {
+      "identity": "m-044",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-044-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-044-01.jpg",
+      "sketch_name": "m2-044-01-sz1.jpg",
+      "photo_name": "m-044-01.jpg"
+    },
+    {
+      "identity": "f-018",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-018-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-018-01.jpg",
+      "sketch_name": "f2-018-01-sz1.jpg",
+      "photo_name": "f-018-01.jpg"
+    },
+    {
+      "identity": "f-022",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-022-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-022-01.jpg",
+      "sketch_name": "f2-022-01-sz1.jpg",
+      "photo_name": "f-022-01.jpg"
+    },
+    {
+      "identity": "f-033",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-033-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-033-01.jpg",
+      "sketch_name": "f2-033-01-sz1.jpg",
+      "photo_name": "f-033-01.jpg"
+    },
+    {
+      "identity": "f-036",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-036-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-036-01.jpg",
+      "sketch_name": "f2-036-01-sz1.jpg",
+      "photo_name": "f-036-01.jpg"
+    },
+    {
+      "identity": "m-009",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-009-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-009-01.jpg",
+      "sketch_name": "m2-009-01-sz1.jpg",
+      "photo_name": "m-009-01.jpg"
+    },
+    {
+      "identity": "f-008",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-008-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-008-01.jpg",
+      "sketch_name": "f2-008-01-sz1.jpg",
+      "photo_name": "f-008-01.jpg"
+    },
+    {
+      "identity": "f-019",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-019-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-019-01.jpg",
+      "sketch_name": "f2-019-01-sz1.jpg",
+      "photo_name": "f-019-01.jpg"
+    },
+    {
+      "identity": "m-056",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-056-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-056-01.jpg",
+      "sketch_name": "m2-056-01-sz1.jpg",
+      "photo_name": "m-056-01.jpg"
+    }
+  ],
+  "validation": [
+    {
+      "identity": "m-034",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-034-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-034-01.jpg",
+      "sketch_name": "m2-034-01-sz1.jpg",
+      "photo_name": "m-034-01.jpg"
+    },
+    {
+      "identity": "m-038",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-038-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-038-01.jpg",
+      "sketch_name": "m2-038-01-sz1.jpg",
+      "photo_name": "m-038-01.jpg"
+    },
+    {
+      "identity": "f-038",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-038-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-038-01.jpg",
+      "sketch_name": "f2-038-01-sz1.jpg",
+      "photo_name": "f-038-01.jpg"
+    },
+    {
+      "identity": "f-035",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-035-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-035-01.jpg",
+      "sketch_name": "f2-035-01-sz1.jpg",
+      "photo_name": "f-035-01.jpg"
+    },
+    {
+      "identity": "f-024",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-024-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-024-01.jpg",
+      "sketch_name": "f2-024-01-sz1.jpg",
+      "photo_name": "f-024-01.jpg"
+    },
+    {
+      "identity": "f-031",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-031-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-031-01.jpg",
+      "sketch_name": "f2-031-01-sz1.jpg",
+      "photo_name": "f-031-01.jpg"
+    },
+    {
+      "identity": "m-021",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-021-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-021-01.jpg",
+      "sketch_name": "m2-021-01-sz1.jpg",
+      "photo_name": "m-021-01.jpg"
+    },
+    {
+      "identity": "m-043",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-043-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-043-01.jpg",
+      "sketch_name": "m2-043-01-sz1.jpg",
+      "photo_name": "m-043-01.jpg"
+    },
+    {
+      "identity": "f-020",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-020-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-020-01.jpg",
+      "sketch_name": "f2-020-01-sz1.jpg",
+      "photo_name": "f-020-01.jpg"
+    },
+    {
+      "identity": "m-041",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-041-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-041-01.jpg",
+      "sketch_name": "m2-041-01-sz1.jpg",
+      "photo_name": "m-041-01.jpg"
+    },
+    {
+      "identity": "m-016",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-016-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-016-01.jpg",
+      "sketch_name": "m2-016-01-sz1.jpg",
+      "photo_name": "m-016-01.jpg"
+    },
+    {
+      "identity": "f-006",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-006-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-006-01.jpg",
+      "sketch_name": "f2-006-01-sz1.jpg",
+      "photo_name": "f-006-01.jpg"
+    },
+    {
+      "identity": "m-051",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-051-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-051-01.jpg",
+      "sketch_name": "m2-051-01-sz1.jpg",
+      "photo_name": "m-051-01.jpg"
+    }
+  ],
+  "internal_test": [
+    {
+      "identity": "m-035",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-035-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-035-01.jpg",
+      "sketch_name": "m2-035-01-sz1.jpg",
+      "photo_name": "m-035-01.jpg"
+    },
+    {
+      "identity": "m-031",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-031-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-031-01.jpg",
+      "sketch_name": "m2-031-01-sz1.jpg",
+      "photo_name": "m-031-01.jpg"
+    },
+    {
+      "identity": "m-011",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-011-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-011-01.jpg",
+      "sketch_name": "m2-011-01-sz1.jpg",
+      "photo_name": "m-011-01.jpg"
+    },
+    {
+      "identity": "m-042",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-042-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-042-01.jpg",
+      "sketch_name": "m2-042-01-sz1.jpg",
+      "photo_name": "m-042-01.jpg"
+    },
+    {
+      "identity": "m-010",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-010-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-010-01.jpg",
+      "sketch_name": "m2-010-01-sz1.jpg",
+      "photo_name": "m-010-01.jpg"
+    },
+    {
+      "identity": "m-027",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-027-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-027-01.jpg",
+      "sketch_name": "m2-027-01-sz1.jpg",
+      "photo_name": "m-027-01.jpg"
+    },
+    {
+      "identity": "m-019",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-019-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-019-01.jpg",
+      "sketch_name": "m2-019-01-sz1.jpg",
+      "photo_name": "m-019-01.jpg"
+    },
+    {
+      "identity": "m-048",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-048-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-048-01.jpg",
+      "sketch_name": "m2-048-01-sz1.jpg",
+      "photo_name": "m-048-01.jpg"
+    },
+    {
+      "identity": "f-025",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-025-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-025-01.jpg",
+      "sketch_name": "f2-025-01-sz1.jpg",
+      "photo_name": "f-025-01.jpg"
+    },
+    {
+      "identity": "m-058",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-058-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-058-01.jpg",
+      "sketch_name": "m2-058-01-sz1.jpg",
+      "photo_name": "m-058-01.jpg"
+    },
+    {
+      "identity": "f-013",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\f2-013-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\f-013-01.jpg",
+      "sketch_name": "f2-013-01-sz1.jpg",
+      "photo_name": "f-013-01.jpg"
+    },
+    {
+      "identity": "m-015",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-015-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-015-01.jpg",
+      "sketch_name": "m2-015-01-sz1.jpg",
+      "photo_name": "m-015-01.jpg"
+    },
+    {
+      "identity": "m-054",
+      "sketch": "CUFS\\extracted\\CUHK_training_sketch\\sketch\\m2-054-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_training_cropped_photos\\photos\\m-054-01.jpg",
+      "sketch_name": "m2-054-01-sz1.jpg",
+      "photo_name": "m-054-01.jpg"
+    }
+  ],
+  "official_test": [
+    {
+      "identity": "f-039",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f-039-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f-039-01.jpg",
+      "sketch_name": "f-039-01-sz1.jpg",
+      "photo_name": "f-039-01.jpg"
+    },
+    {
+      "identity": "f-040",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f-040-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f-040-01.jpg",
+      "sketch_name": "f-040-01-sz1.jpg",
+      "photo_name": "f-040-01.jpg"
+    },
+    {
+      "identity": "f-041",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f-041-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f-041-01.jpg",
+      "sketch_name": "f-041-01-sz1.jpg",
+      "photo_name": "f-041-01.jpg"
+    },
+    {
+      "identity": "f-042",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f-042-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f-042-01.jpg",
+      "sketch_name": "f-042-01-sz1.jpg",
+      "photo_name": "f-042-01.jpg"
+    },
+    {
+      "identity": "f-043",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f-043-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f-043-01.jpg",
+      "sketch_name": "f-043-01-sz1.jpg",
+      "photo_name": "f-043-01.jpg"
+    },
+    {
+      "identity": "f1-001",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-001-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-001-01.jpg",
+      "sketch_name": "f1-001-01-sz1.jpg",
+      "photo_name": "f1-001-01.jpg"
+    },
+    {
+      "identity": "f1-002",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-002-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-002-01.jpg",
+      "sketch_name": "f1-002-01-sz1.jpg",
+      "photo_name": "f1-002-01.jpg"
+    },
+    {
+      "identity": "f1-003",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-003-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-003-01.jpg",
+      "sketch_name": "f1-003-01-sz1.jpg",
+      "photo_name": "f1-003-01.jpg"
+    },
+    {
+      "identity": "f1-004",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-004-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-004-01.jpg",
+      "sketch_name": "f1-004-01-sz1.jpg",
+      "photo_name": "f1-004-01.jpg"
+    },
+    {
+      "identity": "f1-005",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-005-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-005-01.jpg",
+      "sketch_name": "f1-005-01-sz1.jpg",
+      "photo_name": "f1-005-01.jpg"
+    },
+    {
+      "identity": "f1-006",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-006-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-006-01.jpg",
+      "sketch_name": "f1-006-01-sz1.jpg",
+      "photo_name": "f1-006-01.jpg"
+    },
+    {
+      "identity": "f1-007",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-007-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-007-01.jpg",
+      "sketch_name": "f1-007-01-sz1.jpg",
+      "photo_name": "f1-007-01.jpg"
+    },
+    {
+      "identity": "f1-008",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-008-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-008-01.jpg",
+      "sketch_name": "f1-008-01-sz1.jpg",
+      "photo_name": "f1-008-01.jpg"
+    },
+    {
+      "identity": "f1-009",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-009-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-009-01.jpg",
+      "sketch_name": "f1-009-01-sz1.jpg",
+      "photo_name": "f1-009-01.jpg"
+    },
+    {
+      "identity": "f1-010",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-010-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-010-01.jpg",
+      "sketch_name": "f1-010-01-sz1.jpg",
+      "photo_name": "f1-010-01.jpg"
+    },
+    {
+      "identity": "f1-011",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-011-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-011-01.jpg",
+      "sketch_name": "f1-011-01-sz1.jpg",
+      "photo_name": "f1-011-01.jpg"
+    },
+    {
+      "identity": "f1-012",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-012-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-012-01.jpg",
+      "sketch_name": "f1-012-01-sz1.jpg",
+      "photo_name": "f1-012-01.jpg"
+    },
+    {
+      "identity": "f1-013",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-013-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-013-01.jpg",
+      "sketch_name": "f1-013-01-sz1.jpg",
+      "photo_name": "f1-013-01.jpg"
+    },
+    {
+      "identity": "f1-014",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-014-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-014-01.jpg",
+      "sketch_name": "f1-014-01-sz1.jpg",
+      "photo_name": "f1-014-01.jpg"
+    },
+    {
+      "identity": "f1-015",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\f1-015-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\f1-015-01.jpg",
+      "sketch_name": "f1-015-01-sz1.jpg",
+      "photo_name": "f1-015-01.jpg"
+    },
+    {
+      "identity": "m-063",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-063-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-063-01.jpg",
+      "sketch_name": "m-063-01-sz1.jpg",
+      "photo_name": "m-063-01.jpg"
+    },
+    {
+      "identity": "m-064",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-064-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-064-01.jpg",
+      "sketch_name": "m-064-01-sz1.jpg",
+      "photo_name": "m-064-01.jpg"
+    },
+    {
+      "identity": "m-065",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-065-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-065-01.jpg",
+      "sketch_name": "m-065-01-sz1.jpg",
+      "photo_name": "m-065-01.jpg"
+    },
+    {
+      "identity": "m-066",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-066-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-066-01.jpg",
+      "sketch_name": "m-066-01-sz1.jpg",
+      "photo_name": "m-066-01.jpg"
+    },
+    {
+      "identity": "m-067",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-067-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-067-01.jpg",
+      "sketch_name": "m-067-01-sz1.jpg",
+      "photo_name": "m-067-01.jpg"
+    },
+    {
+      "identity": "m-068",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-068-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-068-01.jpg",
+      "sketch_name": "m-068-01-sz1.jpg",
+      "photo_name": "m-068-01.jpg"
+    },
+    {
+      "identity": "m-069",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-069-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-069-01.jpg",
+      "sketch_name": "m-069-01-sz1.jpg",
+      "photo_name": "m-069-01.jpg"
+    },
+    {
+      "identity": "m-070",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-070-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-070-01.jpg",
+      "sketch_name": "m-070-01-sz1.jpg",
+      "photo_name": "m-070-01.jpg"
+    },
+    {
+      "identity": "m-071",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-071-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-071-01.jpg",
+      "sketch_name": "m-071-01-sz1.jpg",
+      "photo_name": "m-071-01.jpg"
+    },
+    {
+      "identity": "m-072",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-072-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-072-01.jpg",
+      "sketch_name": "m-072-01-sz1.jpg",
+      "photo_name": "m-072-01.jpg"
+    },
+    {
+      "identity": "m-073",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-073-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-073-01.JPG",
+      "sketch_name": "m-073-01-sz1.jpg",
+      "photo_name": "m-073-01.jpg"
+    },
+    {
+      "identity": "m-074",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-074-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-074-01.jpg",
+      "sketch_name": "m-074-01-sz1.jpg",
+      "photo_name": "m-074-01.jpg"
+    },
+    {
+      "identity": "m-075",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-075-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-075-01.jpg",
+      "sketch_name": "m-075-01-sz1.jpg",
+      "photo_name": "m-075-01.jpg"
+    },
+    {
+      "identity": "m-076",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-076-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-076-01.jpg",
+      "sketch_name": "m-076-01-sz1.jpg",
+      "photo_name": "m-076-01.jpg"
+    },
+    {
+      "identity": "m-077",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-077-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-077-01.jpg",
+      "sketch_name": "m-077-01-sz1.jpg",
+      "photo_name": "m-077-01.jpg"
+    },
+    {
+      "identity": "m-078",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-078-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-078-01.jpg",
+      "sketch_name": "m-078-01-sz1.jpg",
+      "photo_name": "m-078-01.jpg"
+    },
+    {
+      "identity": "m-079",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-079-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-079-01.jpg",
+      "sketch_name": "m-079-01-sz1.jpg",
+      "photo_name": "m-079-01.jpg"
+    },
+    {
+      "identity": "m-080",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-080-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-080-01.jpg",
+      "sketch_name": "m-080-01-sz1.jpg",
+      "photo_name": "m-080-01.jpg"
+    },
+    {
+      "identity": "m-081",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-081-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-081-01.jpg",
+      "sketch_name": "m-081-01-sz1.jpg",
+      "photo_name": "m-081-01.jpg"
+    },
+    {
+      "identity": "m-082",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-082-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-082-01.jpg",
+      "sketch_name": "m-082-01-sz1.jpg",
+      "photo_name": "m-082-01.jpg"
+    },
+    {
+      "identity": "m-083",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-083-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-083-01.jpg",
+      "sketch_name": "m-083-01-sz1.jpg",
+      "photo_name": "m-083-01.jpg"
+    },
+    {
+      "identity": "m-084",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-084-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-084-01.JPG",
+      "sketch_name": "m-084-01-sz1.jpg",
+      "photo_name": "m-084-01.jpg"
+    },
+    {
+      "identity": "m-085",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-085-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-085-01.jpg",
+      "sketch_name": "m-085-01-sz1.jpg",
+      "photo_name": "m-085-01.jpg"
+    },
+    {
+      "identity": "m-086",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-086-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-086-01.jpg",
+      "sketch_name": "m-086-01-sz1.jpg",
+      "photo_name": "m-086-01.jpg"
+    },
+    {
+      "identity": "m-087",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-087-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-087-01.jpg",
+      "sketch_name": "m-087-01-sz1.jpg",
+      "photo_name": "m-087-01.jpg"
+    },
+    {
+      "identity": "m-088",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-088-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-088-01.jpg",
+      "sketch_name": "m-088-01-sz1.jpg",
+      "photo_name": "m-088-01.jpg"
+    },
+    {
+      "identity": "m-089",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-089-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-089-01.jpg",
+      "sketch_name": "m-089-01-sz1.jpg",
+      "photo_name": "m-089-01.jpg"
+    },
+    {
+      "identity": "m-090",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-090-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-090-01.jpg",
+      "sketch_name": "m-090-01-sz1.jpg",
+      "photo_name": "m-090-01.jpg"
+    },
+    {
+      "identity": "m-091",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-091-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-091-01.jpg",
+      "sketch_name": "m-091-01-sz1.jpg",
+      "photo_name": "m-091-01.jpg"
+    },
+    {
+      "identity": "m-092",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-092-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-092-01.jpg",
+      "sketch_name": "m-092-01-sz1.jpg",
+      "photo_name": "m-092-01.jpg"
+    },
+    {
+      "identity": "m-093",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-093-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-093-01.jpg",
+      "sketch_name": "m-093-01-sz1.jpg",
+      "photo_name": "m-093-01.jpg"
+    },
+    {
+      "identity": "m-094",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-094-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-094-01.jpg",
+      "sketch_name": "m-094-01-sz1.jpg",
+      "photo_name": "m-094-01.jpg"
+    },
+    {
+      "identity": "m-095",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-095-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-095-01.jpg",
+      "sketch_name": "m-095-01-sz1.jpg",
+      "photo_name": "m-095-01.jpg"
+    },
+    {
+      "identity": "m-096",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-096-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-096-01.jpg",
+      "sketch_name": "m-096-01-sz1.jpg",
+      "photo_name": "m-096-01.jpg"
+    },
+    {
+      "identity": "m-097",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-097-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-097-01.jpg",
+      "sketch_name": "m-097-01-sz1.jpg",
+      "photo_name": "m-097-01.jpg"
+    },
+    {
+      "identity": "m-098",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-098-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-098-01.jpg",
+      "sketch_name": "m-098-01-sz1.jpg",
+      "photo_name": "m-098-01.jpg"
+    },
+    {
+      "identity": "m-099",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-099-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-099-01.jpg",
+      "sketch_name": "m-099-01-sz1.jpg",
+      "photo_name": "m-099-01.jpg"
+    },
+    {
+      "identity": "m-100",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-100-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-100-01.jpg",
+      "sketch_name": "m-100-01-sz1.jpg",
+      "photo_name": "m-100-01.jpg"
+    },
+    {
+      "identity": "m-101",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m-101-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m-101-01.jpg",
+      "sketch_name": "m-101-01-sz1.jpg",
+      "photo_name": "m-101-01.jpg"
+    },
+    {
+      "identity": "m1-001",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-001-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-001-01.jpg",
+      "sketch_name": "m1-001-01-sz1.jpg",
+      "photo_name": "m1-001-01.jpg"
+    },
+    {
+      "identity": "m1-002",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-002-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-002-01.jpg",
+      "sketch_name": "m1-002-01-sz1.jpg",
+      "photo_name": "m1-002-01.jpg"
+    },
+    {
+      "identity": "m1-003",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-003-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-003-01.jpg",
+      "sketch_name": "m1-003-01-sz1.jpg",
+      "photo_name": "m1-003-01.jpg"
+    },
+    {
+      "identity": "m1-004",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-004-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-004-01.jpg",
+      "sketch_name": "m1-004-01-sz1.jpg",
+      "photo_name": "m1-004-01.jpg"
+    },
+    {
+      "identity": "m1-005",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-005-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-005-01.jpg",
+      "sketch_name": "m1-005-01-sz1.jpg",
+      "photo_name": "m1-005-01.jpg"
+    },
+    {
+      "identity": "m1-006",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-006-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-006-01.jpg",
+      "sketch_name": "m1-006-01-sz1.jpg",
+      "photo_name": "m1-006-01.jpg"
+    },
+    {
+      "identity": "m1-007",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-007-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-007-01.jpg",
+      "sketch_name": "m1-007-01-sz1.jpg",
+      "photo_name": "m1-007-01.jpg"
+    },
+    {
+      "identity": "m1-008",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-008-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-008-01.jpg",
+      "sketch_name": "m1-008-01-sz1.jpg",
+      "photo_name": "m1-008-01.jpg"
+    },
+    {
+      "identity": "m1-009",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-009-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-009-01.jpg",
+      "sketch_name": "m1-009-01-sz1.jpg",
+      "photo_name": "m1-009-01.jpg"
+    },
+    {
+      "identity": "m1-010",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-010-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-010-01.jpg",
+      "sketch_name": "m1-010-01-sz1.jpg",
+      "photo_name": "m1-010-01.jpg"
+    },
+    {
+      "identity": "m1-011",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-011-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-011-01.jpg",
+      "sketch_name": "m1-011-01-sz1.jpg",
+      "photo_name": "m1-011-01.jpg"
+    },
+    {
+      "identity": "m1-012",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-012-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-012-01.jpg",
+      "sketch_name": "m1-012-01-sz1.jpg",
+      "photo_name": "m1-012-01.jpg"
+    },
+    {
+      "identity": "m1-013",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-013-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-013-01.jpg",
+      "sketch_name": "m1-013-01-sz1.jpg",
+      "photo_name": "m1-013-01.jpg"
+    },
+    {
+      "identity": "m1-014",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-014-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-014-01.jpg",
+      "sketch_name": "m1-014-01-sz1.jpg",
+      "photo_name": "m1-014-01.jpg"
+    },
+    {
+      "identity": "m1-015",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-015-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-015-01.jpg",
+      "sketch_name": "m1-015-01-sz1.jpg",
+      "photo_name": "m1-015-01.jpg"
+    },
+    {
+      "identity": "m1-016",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-016-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-016-01.jpg",
+      "sketch_name": "m1-016-01-sz1.jpg",
+      "photo_name": "m1-016-01.jpg"
+    },
+    {
+      "identity": "m1-017",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-017-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-017-01.jpg",
+      "sketch_name": "m1-017-01-sz1.jpg",
+      "photo_name": "m1-017-01.jpg"
+    },
+    {
+      "identity": "m1-018",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-018-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-018-01.jpg",
+      "sketch_name": "m1-018-01-sz1.jpg",
+      "photo_name": "m1-018-01.jpg"
+    },
+    {
+      "identity": "m1-019",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-019-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-019-01.jpg",
+      "sketch_name": "m1-019-01-sz1.jpg",
+      "photo_name": "m1-019-01.jpg"
+    },
+    {
+      "identity": "m1-020",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-020-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-020-01.jpg",
+      "sketch_name": "m1-020-01-sz1.jpg",
+      "photo_name": "m1-020-01.jpg"
+    },
+    {
+      "identity": "m1-021",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-021-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-021-01.jpg",
+      "sketch_name": "m1-021-01-sz1.jpg",
+      "photo_name": "m1-021-01.jpg"
+    },
+    {
+      "identity": "m1-022",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-022-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-022-01.jpg",
+      "sketch_name": "m1-022-01-sz1.jpg",
+      "photo_name": "m1-022-01.jpg"
+    },
+    {
+      "identity": "m1-023",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-023-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-023-01.jpg",
+      "sketch_name": "m1-023-01-sz1.jpg",
+      "photo_name": "m1-023-01.jpg"
+    },
+    {
+      "identity": "m1-024",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-024-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-024-01.jpg",
+      "sketch_name": "m1-024-01-sz1.jpg",
+      "photo_name": "m1-024-01.jpg"
+    },
+    {
+      "identity": "m1-025",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-025-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-025-01.jpg",
+      "sketch_name": "m1-025-01-sz1.jpg",
+      "photo_name": "m1-025-01.jpg"
+    },
+    {
+      "identity": "m1-026",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-026-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-026-01.jpg",
+      "sketch_name": "m1-026-01-sz1.jpg",
+      "photo_name": "m1-026-01.jpg"
+    },
+    {
+      "identity": "m1-027",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-027-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-027-01.jpg",
+      "sketch_name": "m1-027-01-sz1.jpg",
+      "photo_name": "m1-027-01.jpg"
+    },
+    {
+      "identity": "m1-028",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-028-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-028-01.jpg",
+      "sketch_name": "m1-028-01-sz1.jpg",
+      "photo_name": "m1-028-01.jpg"
+    },
+    {
+      "identity": "m1-029",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-029-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-029-01.jpg",
+      "sketch_name": "m1-029-01-sz1.jpg",
+      "photo_name": "m1-029-01.jpg"
+    },
+    {
+      "identity": "m1-030",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-030-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-030-01.jpg",
+      "sketch_name": "m1-030-01-sz1.jpg",
+      "photo_name": "m1-030-01.jpg"
+    },
+    {
+      "identity": "m1-031",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-031-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-031-01.jpg",
+      "sketch_name": "m1-031-01-sz1.jpg",
+      "photo_name": "m1-031-01.jpg"
+    },
+    {
+      "identity": "m1-032",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-032-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-032-01.jpg",
+      "sketch_name": "m1-032-01-sz1.jpg",
+      "photo_name": "m1-032-01.jpg"
+    },
+    {
+      "identity": "m1-033",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-033-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-033-01.jpg",
+      "sketch_name": "m1-033-01-sz1.jpg",
+      "photo_name": "m1-033-01.jpg"
+    },
+    {
+      "identity": "m1-034",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-034-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-034-01.jpg",
+      "sketch_name": "m1-034-01-sz1.jpg",
+      "photo_name": "m1-034-01.jpg"
+    },
+    {
+      "identity": "m1-035",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-035-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-035-01.jpg",
+      "sketch_name": "m1-035-01-sz1.jpg",
+      "photo_name": "m1-035-01.jpg"
+    },
+    {
+      "identity": "m1-036",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-036-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-036-01.jpg",
+      "sketch_name": "m1-036-01-sz1.jpg",
+      "photo_name": "m1-036-01.jpg"
+    },
+    {
+      "identity": "m1-037",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-037-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-037-01.jpg",
+      "sketch_name": "m1-037-01-sz1.jpg",
+      "photo_name": "m1-037-01.jpg"
+    },
+    {
+      "identity": "m1-038",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-038-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-038-01.jpg",
+      "sketch_name": "m1-038-01-sz1.jpg",
+      "photo_name": "m1-038-01.jpg"
+    },
+    {
+      "identity": "m1-039",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-039-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-039-01.jpg",
+      "sketch_name": "m1-039-01-sz1.jpg",
+      "photo_name": "m1-039-01.jpg"
+    },
+    {
+      "identity": "m1-040",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-040-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-040-01.JPG",
+      "sketch_name": "m1-040-01-sz1.jpg",
+      "photo_name": "m1-040-01.jpg"
+    },
+    {
+      "identity": "m1-041",
+      "sketch": "CUFS\\extracted\\CUHK_testing_sketch\\sketch\\m1-041-01-sz1.jpg",
+      "photo": "CUFS\\extracted\\CUHK_testing_photo\\photo\\m1-041-01.JPG",
+      "sketch_name": "m1-041-01-sz1.jpg",
+      "photo_name": "m1-041-01.jpg"
+    }
+  ]
+}
