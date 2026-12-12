@@ -101,3 +101,17 @@ The deployed checkpoint is a compact **Pix2Pix conditional GAN** trained on pair
 The backend applies EXIF orientation, converts transparent images onto a white background, optionally removes the handwritten header found on tall CUHK scan pages, preserves aspect ratio with white letterboxing, and normalizes pixels to the range `[-1, 1]`. The model output is converted back to an RGB PNG for display and download.
 
 The architecture is the implementation actually included here. It is not the more advanced six-level FaceGAN design described in the project’s technical proposal.
+
+## Dataset and scope
+
+The local project dataset contains **188 paired CUHK examples** from CUFS: 88 official training pairs and 100 held-out official test pairs. The trained model used a smaller identity-separated split of the training portion. The dataset archives are not included in this GitHub deployment package; the 12 small demonstration sketches are bundled separately.
+
+This repository is prepared for **inference and web deployment**, not model training. Training/evaluation source scripts, the complete dataset, resumable training checkpoints, and local user-generated files remain outside the deployment package.
+
+### Known limitations
+
+- The training set is small, so generated portraits can be blurry or inconsistent.
+- Outputs are low-resolution previews (128 x 160), not production-quality photographs.
+- The model is a research demonstration and has not been validated across broad populations or real-world forensic use.
+- Training/evaluation screens show available report data only; they do not launch training jobs.
+- Uploaded sketches and generated portraits are stored in application history. Do not use sensitive images on a public instance.
