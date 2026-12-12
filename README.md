@@ -161,3 +161,22 @@ The Flask backend exposes these routes:
 Uploads are limited to 10 MB and accepted image formats are PNG, JPG/JPEG, and WEBP. Invalid uploads return an error response instead of being passed to the model.
 
 By default, local history and generation files are written under `artifacts/`. The Render Blueprint sets `S2V_DATA_DIR=/var/data` so runtime images and history use its persistent disk. The backend keeps up to the latest 100 history records.
+
+## Hosting and deployment
+
+The repository includes a Render Blueprint at `render.yaml` and a production dependency file at `requirements-render.txt`.
+
+### Render configuration
+
+- Python runtime: 3.13.5
+- Web process: Gunicorn with one worker and one thread
+- Health check: `/api/health`
+- Persistent disk: 1 GB mounted at `/var/data`
+- Runtime sample directory: `deployment/samples/`
+- Automatic deploys: disabled in the Blueprint
+
+To deploy, connect the GitHub repository to Render, create a Blueprint from the repository root, review the service settings, and apply only after approving the charges. The selected `1c-2g` service and persistent disk are **paid resources**. Check Render’s current pricing and the account’s billing details before provisioning. No hosted deployment or public service URL has been created yet.
+
+### Runtime configuration
+
+The Blueprint sets `S2V_DATA_DIR`, `S2V_SAMPLE_DIR`, `TF_NUM_INTRAOP_THREADS`, and `TF_NUM_INTEROP_THREADS`. Render supplies `PORT`. No application API keys or secrets are required by this configuration.
