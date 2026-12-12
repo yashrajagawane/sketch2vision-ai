@@ -18,6 +18,21 @@
 
 > **Project status:** The application package and Render Blueprint are in this repository. No public hosting deployment has been created yet.
 
+## Contents
+
+- [Project overview](#project-overview)
+- [Sample input](#sample-input)
+- [Project components](#project-components)
+- [Application architecture](#application-architecture)
+- [AI model](#ai-model)
+- [Dataset and scope](#dataset-and-scope)
+- [Run locally on Windows](#run-locally-on-windows)
+- [API reference](#api-reference)
+- [Hosting and deployment](#hosting-and-deployment)
+- [Privacy and security](#privacy-and-security)
+- [License](#license)
+- [Contributing](#contributing)
+
 ## Project overview
 
 The application follows a simple image-to-image workflow: provide a face sketch, preprocess it to the model input format, run the trained generator, and review or download the generated portrait.
@@ -30,7 +45,7 @@ The application follows a simple image-to-image workflow: provide a face sketch,
 | **Generation** | Run the included trained TensorFlow/Keras checkpoint and view the input and output side by side |
 | **History** | Browse recent generations and reopen or download stored images |
 | **Downloads** | Save generated portraits as PNG files |
-| **Training & evaluation views** | Read API-backed training/evaluation data when those report artifacts are present |
+| **Training & evaluation views** | Read report data when present; the deployment-only package omits those optional artifacts, so these views may be empty |
 | **Model information** | View the active model and its health state |
 
 ### User flow
@@ -91,7 +106,7 @@ The deployed checkpoint is a compact **Pix2Pix conditional GAN** trained on pair
 | --- | --- |
 | Generator | Five-level U-Net with encoder/decoder skip connections |
 | Discriminator | Conditional 70 x 70 PatchGAN used during training |
-| Framework | TensorFlow / Keras 2.20 |
+| Framework | TensorFlow 2.20.0 with the Keras API |
 | Model input | RGB image, 128 pixels wide by 160 pixels high |
 | Output | RGB portrait preview at the model canvas resolution |
 | Checkpoint | `artifacts/training/best_generator.keras` (about 23.9 MB) |
@@ -195,3 +210,8 @@ This repository includes the MIT License in [`LICENSE`](LICENSE). Dataset archiv
 ## Contributing
 
 Bug reports and focused improvements are welcome. Please keep changes aligned with the implemented TensorFlow/Flask stack and avoid committing datasets, local uploads, secrets, or generated user history.
+
+
+---
+
+<p align="center"><sub>Sketch2Vision AI · A focused research demo for sketch-to-portrait translation</sub></p>
