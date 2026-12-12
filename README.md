@@ -17,3 +17,49 @@
 </div>
 
 > **Project status:** The application package and Render Blueprint are in this repository. No public hosting deployment has been created yet.
+
+## Project overview
+
+The application follows a simple image-to-image workflow: provide a face sketch, preprocess it to the model input format, run the trained generator, and review or download the generated portrait.
+
+### Core capabilities
+
+| Area | Available functionality |
+| --- | --- |
+| **Studio** | Upload PNG, JPG/JPEG, or WEBP sketches (up to 10 MB), or choose one of 12 bundled sketches |
+| **Generation** | Run the included trained TensorFlow/Keras checkpoint and view the input and output side by side |
+| **History** | Browse recent generations and reopen or download stored images |
+| **Downloads** | Save generated portraits as PNG files |
+| **Training & evaluation views** | Read API-backed training/evaluation data when those report artifacts are present |
+| **Model information** | View the active model and its health state |
+
+### User flow
+
+1. Open the web studio.
+2. Upload a sketch or select a bundled sample.
+3. Generate a portrait with the trained checkpoint.
+4. Compare the input and generated result.
+5. Download the result or revisit it in History.
+
+The inference package includes the model and sample inputs. Full CUFS archives, training scripts, local histories, and intermediate checkpoints are intentionally kept out of this deployment repository.
+
+## Sample input
+
+The repository bundles 12 sample sketches for demonstrations. This is an actual input sketch; generated output is produced by the application at runtime.
+
+<p align="center">
+  <img src="deployment/samples/f-039.jpg" alt="Bundled CUHK face sketch input sample" width="260">
+</p>
+
+## Project components
+
+| Path | Purpose |
+| --- | --- |
+| `backend/app.py` | Flask application, API routes, inference, history, and downloads |
+| `frontend/` | Browser interface, styling, and client-side workflow |
+| `training/data.py` | Image conversion, aspect-preserving resize, and model input normalization |
+| `artifacts/training/best_generator.keras` | Trained generator checkpoint used for inference |
+| `data/splits.json` | Sample identity manifest used by the sample picker |
+| `deployment/samples/` | Small bundled sample-sketch set for hosted use |
+| `render.yaml` | Render Blueprint configuration |
+| `requirements-render.txt` | Runtime dependencies plus Gunicorn |
