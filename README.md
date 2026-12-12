@@ -63,3 +63,22 @@ The repository bundles 12 sample sketches for demonstrations. This is an actual 
 | `deployment/samples/` | Small bundled sample-sketch set for hosted use |
 | `render.yaml` | Render Blueprint configuration |
 | `requirements-render.txt` | Runtime dependencies plus Gunicorn |
+
+## Application architecture
+
+```mermaid
+flowchart LR
+    U[User browser] --> W[Flask web app]
+    W --> UI[Frontend assets]
+    W --> API[Flask API]
+    API --> V[Validate image upload]
+    V --> P[Preprocess to 128 x 160 RGB]
+    P --> G[TensorFlow / Keras generator]
+    G --> R[Generated portrait PNG]
+    R --> S[History and image storage]
+    API --> D[Download endpoint]
+    S --> D
+    API --> C[Health, model, and sample endpoints]
+```
+
+The app loads `artifacts/training/best_generator.keras` on the first generation request. On Render, `S2V_DATA_DIR` points history and generated files to the configured persistent disk. The bundled samples are served from `deployment/samples/` using the identity manifest in `data/splits.json`.
