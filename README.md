@@ -140,3 +140,24 @@ python backend\app.py
 Keep that terminal open while using the app. Then open **http://127.0.0.1:5000** in your browser. Stop the server with **Ctrl+C** in the terminal.
 
 The main packages are pinned in `requirements.txt`: TensorFlow 2.20.0, Flask 3.1.3, Pillow 12.0.0, and NumPy 2.3.2. The CUFS archives are not needed for uploaded-image inference; the model checkpoint is included in the repository.
+
+## API reference
+
+The Flask backend exposes these routes:
+
+| Method | Route | Purpose |
+| --- | --- | --- |
+| `GET` | `/api/health` | App and checkpoint availability |
+| `GET` | `/api/models` | Active model and input metadata |
+| `GET` | `/api/samples` | Bundled sample list |
+| `GET` | `/api/samples/<sample_id>/image` | Retrieve a sample sketch |
+| `POST` | `/api/generate` | Generate from multipart `image` or a `sample_id` |
+| `GET` | `/api/history` | List recent saved generations |
+| `GET` | `/api/download/<id>?type=generated` or `type=sketch` | Download an output or source sketch |
+| `GET` | `/api/training/history` | Read training history if present |
+| `GET` | `/api/training/previews` | List training previews if present |
+| `GET` | `/api/evaluation` | Read evaluation results if present |
+
+Uploads are limited to 10 MB and accepted image formats are PNG, JPG/JPEG, and WEBP. Invalid uploads return an error response instead of being passed to the model.
+
+By default, local history and generation files are written under `artifacts/`. The Render Blueprint sets `S2V_DATA_DIR=/var/data` so runtime images and history use its persistent disk. The backend keeps up to the latest 100 history records.
