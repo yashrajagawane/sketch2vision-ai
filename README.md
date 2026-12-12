@@ -180,3 +180,18 @@ To deploy, connect the GitHub repository to Render, create a Blueprint from the 
 ### Runtime configuration
 
 The Blueprint sets `S2V_DATA_DIR`, `S2V_SAMPLE_DIR`, `TF_NUM_INTRAOP_THREADS`, and `TF_NUM_INTEROP_THREADS`. Render supplies `PORT`. No application API keys or secrets are required by this configuration.
+
+## Privacy and security
+
+- The app has no user authentication. Anyone who can reach a public deployment can use its upload and generation endpoints.
+- History and download routes can expose previously uploaded sketches and generated portraits to visitors of the same app.
+- Use non-sensitive demonstration images and restrict access at the hosting layer if the app will be shared publicly.
+- The server limits image size and validates file types, but this project is a student demonstration rather than a hardened multi-user service.
+
+## License
+
+This repository includes the MIT License in [`LICENSE`](LICENSE). Dataset archives are excluded from the repository; verify the dataset’s own terms before redistributing dataset material.
+
+## Contributing
+
+Bug reports and focused improvements are welcome. Please keep changes aligned with the implemented TensorFlow/Flask stack and avoid committing datasets, local uploads, secrets, or generated user history.
