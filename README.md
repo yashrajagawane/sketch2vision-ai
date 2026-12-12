@@ -115,3 +115,28 @@ This repository is prepared for **inference and web deployment**, not model trai
 - The model is a research demonstration and has not been validated across broad populations or real-world forensic use.
 - Training/evaluation screens show available report data only; they do not launch training jobs.
 - Uploaded sketches and generated portraits are stored in application history. Do not use sensitive images on a public instance.
+
+## Run locally on Windows
+
+### Prerequisites
+
+- Windows 10 or 11, 64-bit
+- Python 3.11 through 3.13
+- Internet access for package installation
+- The repository and its included trained checkpoint
+
+### Installation and startup
+
+Open PowerShell in the repository root (the folder containing `backend`, `frontend`, and `requirements.txt`) and run:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python backend\app.py
+```
+
+Keep that terminal open while using the app. Then open **http://127.0.0.1:5000** in your browser. Stop the server with **Ctrl+C** in the terminal.
+
+The main packages are pinned in `requirements.txt`: TensorFlow 2.20.0, Flask 3.1.3, Pillow 12.0.0, and NumPy 2.3.2. The CUFS archives are not needed for uploaded-image inference; the model checkpoint is included in the repository.
