@@ -113,7 +113,7 @@ The deployed checkpoint is a compact **Pix2Pix conditional GAN** trained on pair
 
 ### Inference preprocessing
 
-The backend applies EXIF orientation, converts transparent images onto a white background, optionally removes the handwritten header found on tall CUHK scan pages, preserves aspect ratio with white letterboxing, and normalizes pixels to the range `[-1, 1]`. The model output is converted back to an RGB PNG for display and download.
+The backend applies EXIF orientation, converts transparent images onto a white background, optionally removes the handwritten header found on tall CUHK scan pages, preserves aspect ratio with white letterboxing, and normalizes pixels to the range `[-1, 1]`.
 
 The architecture is the implementation actually included here. It is not the more advanced six-level FaceGAN design described in the project’s technical proposal.
 
