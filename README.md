@@ -41,7 +41,7 @@ The application follows a simple image-to-image workflow: provide a face sketch,
 
 | Area | Available functionality |
 | --- | --- |
-| **Studio** | Upload PNG, JPG/JPEG, or WEBP sketches (up to 10 MB), or choose one of 12 bundled sketches |
+| **Studio** | Upload PNG, JPG/JPEG, or WEBP sketches (up to 15 MB), or choose one of 12 bundled sketches |
 | **Generation** | Run the included trained TensorFlow/Keras checkpoint and view the input and output side by side |
 | **History** | Browse recent generations and reopen or download stored images |
 | **Downloads** | Save generated portraits as PNG files |
