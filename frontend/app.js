@@ -29,6 +29,7 @@ async function requestJson(url, options) {
   return body;
 }
 
+
 async function checkHealth() {
   const pill = $('#model-status');
   try {
